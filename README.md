@@ -1,4 +1,4 @@
-﻿Apresentar conceitos essenciais de Design Patterns (Padrões de Projeto) aplicados em Python de forma prática e estruturada.
+﻿Apresentar na prática os principais Design Patterns em Python para iniciantes.
 Estudantes de Engenharia de Software, Inteligência Artificial e desenvolvedores iniciantes.
 - Python 3.x instalado
 - Conhecimentos básicos de Programação Orientada a Objetos (POO) e Git/GitHub
