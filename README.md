@@ -1,21 +1,26 @@
-﻿<<<<<<< HEAD
-ï»¿Capacitar estudantes na aplicaÃ§Ã£o de Design Patterns utilizando Python.
-=======
-ï»¿Apresentar na prÃ¡tica os principais Design Patterns em Python para iniciantes.
->>>>>>> feature/ajuste-intro
-Estudantes de Engenharia de Software, InteligÃªncia Artificial e desenvolvedores iniciantes.
-- Python 3.x instalado
-- Conhecimentos bÃ¡sicos de ProgramaÃ§Ã£o Orientada a Objetos (POO) e Git/GitHub
+# Sistema de Acompanhamento de Status de Produtos (Design Pattern Observer)
+
+## Objetivo
+Demonstrar na prática a aplicação do padrão de projeto comportamental **Observer** em Python, desacoplando o gerenciamento de status de um produto das notificações enviadas aos setores de Estoque, Financeiro, Cliente, Logística e Segurança.
+
+## Público-alvo
+Estudantes de Engenharia de Software, Inteligência Artificial e desenvolvedores iniciantes interessados em Programação Orientada a Objetos (POO) e Padrões de Projeto.
+
+## Pré-requisitos
+- Python 3.8 ou superior instalado
+- Conhecimentos básicos de classes, herança e polimorfismo em Python
+
 ## Estrutura do Projeto
-- `untitled12.py`: ImplementaÃ§Ã£o prÃ¡tica dos padrÃµes de projeto em Python
-- `docs/01-introducao.md`: Conceitos fundamentais e classificaÃ§Ã£o dos padrÃµes
-- `docs/02-exemplos.md`: Guia de execuÃ§Ã£o e anÃ¡lise do cÃ³digo
-- `conflito-resolvido.md`: Registro tÃ©cnico da resoluÃ§Ã£o de conflito de merge
-- `aprendizados.md`: ReflexÃ£o final sobre o fluxo de trabalho com Git e GitHub
+- `observer_produtos.py`: Implementação completa do padrão Observer com a classe `Produto` (Subject) e os observadores (`Estoque`, `Financeiro`, `Cliente`, `Logistica` e `Seguranca`).
+- `docs/01-introducao.md`: Conceitos fundamentais do Design Pattern Observer e sua arquitetura no projeto.
+- `docs/02-exemplos.md`: Guia de execução e fluxo de estados simulados no código.
+- `conflito-resolvido.md`: Registro técnico da resolução de conflito de merge.
+- `aprendizados.md`: Reflexão final sobre o fluxo de trabalho com Git e GitHub.
 
 ## Como navegar
-1. Leia a introduÃ§Ã£o em `docs/01-introducao.md`.
-2. Consulte os detalhes de execuÃ§Ã£o em `docs/02-exemplos.md` e execute o cÃ³digo Python.
+1. Leia a arquitetura do padrão em `docs/01-introducao.md`.
+2. Consulte o guia de execução em `docs/02-exemplos.md`.
+3. Execute o programa no terminal com `python observer_produtos.py`.
 
 ## Autoria
 Desenvolvido para o Projeto Final Integrador de Git e GitHub.

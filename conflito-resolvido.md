@@ -1,5 +1,5 @@
-﻿# Registro de Conflito Resolvido
+# Registro de Conflito Resolvido
 
 - **Arquivo afetado:** `README.md`
 - **Causa:** Alteração simultânea na seção `## Objetivo` entre as branches `main` e `feature/ajuste-intro`.
-- **Decisão tomada:** Unificação das duas redações para manter clareza sobre o público-alvo e o foco prático em Python.
+- **Decisão tomada:** Remoção dos marcadores de conflito e unificação das duas redações para descrever com clareza o sistema de acompanhamento de produtos com Design Pattern Observer.
